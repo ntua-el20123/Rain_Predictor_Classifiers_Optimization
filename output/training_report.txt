@@ -1,0 +1,15 @@
+TRAINING & EVALUATION REPORT
+============================================================
+
+Classifiers (default parameters)
+------------------------------------------------------------
+  RF    F1 = 0.8197  << best
+  LR    F1 = 0.8134
+  SVC   F1 = 0.8066
+  MLP   F1 = 0.8060
+  NB    F1 = 0.8054
+  KNN   F1 = 0.7987
+  DT    F1 = 0.7691
+
+Submission: submission.csv (2421 rows)
+Model used: RF

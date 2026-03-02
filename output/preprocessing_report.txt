@@ -1,0 +1,35 @@
+PREPROCESSING REPORT
+============================================================
+
+Feature Engineering
+------------------------------------------------------------
+Composite features: TempAvg, TempDiff, PressureAvg,
+  PressureDiff, HumidityDiff, WindSpeedAvg,
+  WindSpeedDiff, CloudAvg, Month
+
+Dropped Columns
+------------------------------------------------------------
+Date, MinTemp, MaxTemp, Evaporation, WindDir9am,
+WindDir3pm, Temp9am, Temp3pm, Pressure9am, Pressure3pm,
+Humidity9am, Humidity3pm, WindSpeed9am, WindSpeed3pm,
+Cloud9am, Cloud3pm
+
+Missing-Value Handling
+------------------------------------------------------------
+Sunshine: median imputation
+Remaining: forward fill + backward fill
+
+Encoding
+------------------------------------------------------------
+WindGustDir: Ordinal Encoding
+Location:    Target Encoding
+
+Scaling
+------------------------------------------------------------
+StandardScaler applied to all numerical features
+
+Dataset Sizes
+------------------------------------------------------------
+Training:   (5082, 15)
+Validation: (2178, 15)
+Test:       (2421, 15)

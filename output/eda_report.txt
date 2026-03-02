@@ -1,0 +1,70 @@
+EXPLORATORY DATA ANALYSIS REPORT
+============================================================
+
+Samples: 7262
+Features: 24
+
+Data Types
+------------------------------------------------------------
+ID                 int64
+Date                 str
+Location             str
+MinTemp          float64
+MaxTemp          float64
+Rainfall         float64
+Evaporation      float64
+Sunshine         float64
+WindGustDir          str
+WindGustSpeed    float64
+WindDir9am           str
+WindDir3pm           str
+WindSpeed9am     float64
+WindSpeed3pm     float64
+Humidity9am      float64
+Humidity3pm      float64
+Pressure9am      float64
+Pressure3pm      float64
+Cloud9am         float64
+Cloud3pm         float64
+Temp9am          float64
+Temp3pm          float64
+RainToday          int64
+RainTomorrow       int64
+
+Target Distribution
+------------------------------------------------------------
+  0: 5623 (77.4%)
+  1: 1639 (22.6%)
+
+Missing Values
+------------------------------------------------------------
+  MinTemp: 25 (0.3%)
+  MaxTemp: 11 (0.2%)
+  Evaporation: 3039 (41.8%)
+  Sunshine: 3445 (47.4%)
+  WindGustDir: 475 (6.5%)
+  WindGustSpeed: 473 (6.5%)
+  WindDir9am: 570 (7.8%)
+  WindDir3pm: 213 (2.9%)
+  WindSpeed9am: 55 (0.8%)
+  WindSpeed3pm: 134 (1.8%)
+  Humidity9am: 77 (1.1%)
+  Humidity3pm: 168 (2.3%)
+  Pressure9am: 686 (9.4%)
+  Pressure3pm: 687 (9.5%)
+  Cloud9am: 2670 (36.8%)
+  Cloud3pm: 2819 (38.8%)
+  Temp9am: 34 (0.5%)
+  Temp3pm: 120 (1.7%)
+
+Descriptive Statistics
+------------------------------------------------------------
+            ID  MinTemp  MaxTemp  Rainfall  Evaporation  Sunshine  WindGustSpeed  WindSpeed9am  WindSpeed3pm  Humidity9am  Humidity3pm  Pressure9am  Pressure3pm  Cloud9am  Cloud3pm  Temp9am  Temp3pm  RainToday  RainTomorrow
+count  7262.00  7237.00  7251.00   7262.00      4223.00   3817.00        6789.00       7207.00       7128.00      7185.00      7094.00      6576.00      6575.00   4592.00   4443.00  7228.00  7142.00    7262.00       7262.00
+mean   4849.62    10.64    21.52      2.30         4.70      7.36          39.16         13.67         18.23        70.24        52.36      1018.91      1016.47      4.37      4.49    15.43    20.08       0.23          0.23
+std    2787.03     5.99     6.48      8.03         3.76      3.54          13.85          8.92          8.86        18.81        20.01         7.06         6.99      2.91      2.71     6.08     6.37       0.42          0.42
+min       2.00    -7.60    -3.70      0.00         0.00      0.00           9.00          0.00          0.00         2.00         1.00       990.80       989.90      0.00      0.00    -5.20    -4.10       0.00          0.00
+25%    2441.50     6.40    16.90      0.00         2.20      4.90          30.00          7.00         11.00        58.00        38.00      1014.30      1011.80      1.00      2.00    11.20    15.60       0.00          0.00
+50%    4857.00    10.30    20.80      0.00         4.00      8.20          37.00         13.00         17.00        71.00        53.00      1019.00      1016.60      5.00      5.00    14.90    19.30       0.00          0.00
+75%    7245.75    14.50    25.80      0.80         6.40     10.20          46.00         19.00         24.00        85.00        66.00      1023.60      1021.20      7.00      7.00    19.30    24.20       0.00          0.00
+max    9683.00    28.10    42.80    174.60        50.80     13.60         104.00         65.00         83.00       100.00       100.00      1040.20      1036.70      8.00      9.00    36.50    41.70       1.00          1.00

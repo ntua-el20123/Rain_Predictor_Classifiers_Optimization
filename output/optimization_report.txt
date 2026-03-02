@@ -1,0 +1,25 @@
+OPTIMIZATION REPORT
+============================================================
+
+Optimized Performance
+------------------------------------------------------------
+  MLP   F1 = 0.8212  << best
+  RF    F1 = 0.8210
+  LR    F1 = 0.8154
+  SVC   F1 = 0.8109
+  KNN   F1 = 0.8067
+  NB    F1 = 0.8054
+  DT    F1 = 0.7959
+
+Best Hyperparameters
+------------------------------------------------------------
+  NB: {}
+  KNN: {'n_neighbors': 9}
+  LR: {'C': 10, 'max_iter': 5000}
+  MLP: {'alpha': 0.001, 'hidden_layer_sizes': (50,), 'max_iter': 1000}
+  SVC: {'C': 10, 'kernel': 'linear'}
+  DT: {'max_depth': 10, 'min_samples_split': 5}
+  RF: {'max_depth': 20, 'n_estimators': 100}
+
+Submission: submission_optimized.csv (2421 rows)
+Model used: MLP
